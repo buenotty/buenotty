@@ -4,6 +4,7 @@
 
 <br>
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-buenotty.vercel.app-E0202F?style=for-the-badge&logo=vercel&logoColor=white)](https://buenotty.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-buenotty-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/buenotty/)
 [![YouTube](https://img.shields.io/badge/YouTube-@buenottytech-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@buenottytech)
 [![São Paulo](https://img.shields.io/badge/S%C3%A3o%20Paulo-SP-2ea043?style=for-the-badge)](#)
