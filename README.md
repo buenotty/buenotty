@@ -15,11 +15,13 @@
 
 ## Sobre mim
 
-Trabalho com **dados e automação com LLMs e agentes**. Uso Claude, Codex e Gemini todos os dias, crio skills, agentes e servidores MCP, e escrevo código com IA **sob supervisão**: a lógica, a arquitetura e a revisão são minhas.
+Construo sistemas de dados e de IA que saem do protótipo e entram na rotina de quem trabalha.
 
-- Transformo processos manuais em automações que se medem em minutos ganhos.
-- Gosto de agentes com **validação humana** no começo e execução autônoma depois que a confiança se prova.
-- Curso Sistemas de Informação e estou sempre aprendendo a próxima ferramenta.
+Na FGV, desenvolvi o **Project Center**, um aplicativo desktop (Electron, Windows e macOS) com cerca de 70 mil linhas de código e 27 mil de testes. O preparo de cada projeto caiu de até 60 minutos para 3 e a equipe passou de 1 projeto a cada 1 ou 2 semanas para até 4 por semana. É privado, então não detalho o que ele faz e não há código aqui.
+
+Em IA, construo agentes com a API do Claude e tool-calling. Meu padrão: um humano valida cada decisão no começo, eu meço quanto ele corrige contra um gabarito, e só libero a execução autônoma nos casos de alta confiança. Uso Claude, Codex e Gemini todos os dias e escrevo código com IA **sob supervisão**: a lógica, a arquitetura e a revisão são minhas.
+
+Aberto a vagas de engenharia de IA e de dados, remotas ou híbridas em São Paulo.
 
 ## Tecnologias
 
@@ -33,9 +35,11 @@ Trabalho com **dados e automação com LLMs e agentes**. Uso Claude, Codex e Gem
 
 | Projeto | O que faz |
 |---|---|
-| [**Find-Job-Bot-LinkedIn-Indeed-and-Gupy**](https://github.com/buenotty/Find-Job-Bot-LinkedIn-Indeed-and-Gupy) | Plugin do Claude Code que entrevista a pessoa, estuda o mercado, escreve perfis e currículos e se candidata a vagas no Brasil de forma autônoma (ou quase). |
+| **Project Center** (privado, FGV) | Aplicativo desktop com ~70 mil linhas de código e 27 mil de testes que automatiza o preparo de projetos e a geração de documentos. Código fechado. |
 | [**ticket-triage-agent-demo**](https://github.com/buenotty/ticket-triage-agent-demo) | Agente que classifica e-mails de suporte e abre tickets, com fila de validação humana e avaliação contra gabarito (dados sintéticos). |
+| [**rag-bigquery-gemini-demo**](https://github.com/buenotty/rag-bigquery-gemini-demo) | RAG com busca híbrida (BM25 + vetores), citações verificáveis, recusa sem evidência e avaliação contra gabarito. Backends opcionais Gemini e BigQuery. |
 | [**claude-skill-mercado-livre**](https://github.com/buenotty/claude-skill-mercado-livre) | Skill do Claude Code que escolhe produto por margem e avalia promoções no Mercado Livre, com aprovação humana antes de publicar. |
+| [**open-mac-mouse**](https://github.com/buenotty/open-mac-mouse) | App em Rust que dá rolagem fluida e gestos nos botões laterais a qualquer mouse no Mac. |
 | [**Camera-PTZ-Control**](https://github.com/buenotty/Camera-PTZ-Control) | Controla câmeras PTZ chinesas que só tinham suporte no Internet Explorer. |
 | [**Blockfy**](https://github.com/buenotty/Blockfy) | App Android open source que limita Reels e Shorts (fork do Blokky, que eu mantenho). |
 
