@@ -19,7 +19,7 @@ def hero() -> str:
     lines = [
         ("Olá, bem-vindo(a) ao meu perfil!", 30, "#9ecbff", 0.4),
         ("Meu nome é Samuel Bueno", 44, "#ffffff", 3.0),
-        ("Engenheiro de Dados e IA aplicada", 26, "#7ee787", 5.6),
+        ("Engenheiro de IA", 26, "#7ee787", 5.6),
         ("Construo agentes, automações e dados que funcionam.", 19, "#c9d1d9", 7.8),
     ]
     y, body, clips = 72, [], []
@@ -48,7 +48,7 @@ def hero() -> str:
         f'dur="{6 + k % 5}s" repeatCount="indefinite"/></circle>'
         for k in range(1, 28)
     )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Olá, bem-vindo ao meu perfil. Meu nome é Samuel Bueno, engenheiro de dados e IA aplicada.">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Olá, bem-vindo ao meu perfil. Meu nome é Samuel Bueno, engenheiro de IA.">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#161b22"/><stop offset="1" stop-color="#0b2545"/>
